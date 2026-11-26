@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#100e1b">
+  <title>Kekiopp — цифровой художник</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="ambient ambient-one"></div>
+  <div class="ambient ambient-two"></div>
+  <header class="topbar">
+    <a class="brand" href="#" data-tab="home">Kekiopp</a>
+    <nav aria-label="Основная навигация">
+      <button class="nav-link active" data-tab="home">Главная</button>
+      <button class="nav-link" data-tab="works">Работы</button>
+      <button class="nav-link" data-tab="social">Соцсети</button>
+    </nav>
+  </header>
+
+  <main>
+    <section id="home" class="page active">
+      <div class="hero">
+        <div class="avatar-frame"><img src="images/work-1.jpg" alt="Арт Kekiopp"></div>
+        <span class="artist-tag">Digital artist</span>
+        <h1>Kekiopp <span>(Кеки)</span></h1>
+        <h2>Цифровой художник · Персонажи и фэнтези-арты</h2>
+        <p class="intro">Рисую оригинальных персонажей, мистические и фэнтези-образы, скетчи и спидпейнты. Подписывайся на мои каналы, чтобы не пропустить новые арты.</p>
+        <div class="social-list">
+          <a class="social-card telegram" href="https://t.me/kekiopp" target="_blank" rel="noopener noreferrer">
+            <span class="social-icon">➤</span><span class="social-name">Telegram</span><span class="arrow">↗</span>
+          </a>
+          <a class="social-card tiktok" href="https://www.tiktok.com/@kacerga?_r=1&_t=ZN-9BjfQpIvIJy" target="_blank" rel="noopener noreferrer">
+            <span class="social-icon">♪</span><span class="social-name">TikTok</span><span class="arrow">↗</span>
+          </a>
+          <a class="social-card youtube" href="https://youtube.com/channel/UCvfYRWXsMWUnBg3aQstfy8g?si=WXDEy3gvzzFo-WUj" target="_blank" rel="noopener noreferrer">
+            <span class="social-icon">▶</span><span class="social-name">YouTube</span><span class="arrow">↗</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section id="works" class="page">
+      <div class="section-heading">
+        <p class="eyebrow">PORTFOLIO</p>
+        <h1>Мои <span>работы</span></h1>
+        <p>Подборка артов и скетчей</p>
+      </div>
+      <div class="gallery">
+        <button class="art" data-image="images/work-1.jpg" aria-label="Открыть работу 1"><img src="images/work-1.jpg" alt="Арт 1"></button>
+        <button class="art" data-image="images/work-2.jpg" aria-label="Открыть работу 2"><img src="images/work-2.jpg" alt="Скетч 2"></button>
+        <button class="art" data-image="images/work-3.jpg" aria-label="Открыть работу 3"><img src="images/work-3.jpg" alt="Арт 3"></button>
+        <button class="art" data-image="images/work-4.jpg" aria-label="Открыть работу 4"><img src="images/work-4.jpg" alt="Арт 4"></button>
+        <button class="art" data-image="images/work-5.jpg" aria-label="Открыть работу 5"><img src="images/work-5.jpg" alt="Арт 5"></button>
+      </div>
+    </section>
+
+    <section id="social" class="page">
+      <div class="section-heading">
+        <p class="eyebrow">FIND ME</p>
+        <h1>Мои <span>соцсети</span></h1>
+        <p>Выбирай удобную платформу</p>
+      </div>
+      <div class="social-list social-list-wide">
+        <a class="social-card telegram" href="https://t.me/kekiopp" target="_blank" rel="noopener noreferrer"><span class="social-icon">➤</span><span class="social-name">Telegram</span><span class="arrow">↗</span></a>
+        <a class="social-card tiktok" href="https://www.tiktok.com/@kacerga?_r=1&_t=ZN-9BjfQpIvIJy" target="_blank" rel="noopener noreferrer"><span class="social-icon">♪</span><span class="social-name">TikTok</span><span class="arrow">↗</span></a>
+        <a class="social-card youtube" href="https://youtube.com/channel/UCvfYRWXsMWUnBg3aQstfy8g?si=WXDEy3gvzzFo-WUj" target="_blank" rel="noopener noreferrer"><span class="social-icon">▶</span><span class="social-name">YouTube</span><span class="arrow">↗</span></a>
+      </div>
+    </section>
+  </main>
+
+  <div class="lightbox" id="lightbox" aria-hidden="true">
+    <button class="lightbox-close" aria-label="Закрыть">×</button>
+    <img src="" alt="Увеличенная работа">
+  </div>
+  <footer>© Kekiopp</footer>
+  <script src="script.js"></script>
+</body>
+</html>
